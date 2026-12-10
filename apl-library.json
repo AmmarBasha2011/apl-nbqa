@@ -3,7 +3,7 @@
  "package": "nbqa",
  "version": "1.0.0",
  "title": "مكتبة nbqa للغة APL",
- "description": "مكتبة nbqa للغة APL. كلمات عربية للغة APL تلف حزمة nbqa.",
+ "description": "تشغيل أدوات جودة الشيفرة على دفاتر Jupyter بأسماء عربية: قراءة المخرجات وإعادة كتابة المصدر.",
  "entry": "nbqa_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
